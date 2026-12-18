@@ -131,7 +131,7 @@ abstract class Preferences {
 
   /// Keeps the connect button still and stops the decorative loops, as the system's own reduce
   /// motion setting does: less CPU, and so battery, on a laptop or an old phone.
-  static final reduceAnimations = PreferencesNotifier.create<bool, bool>("reduce_animations", false);
+  static final reduceAnimations = PreferencesNotifier.create<bool, bool>("reduce_animations", true);
 
   static final startedByUser = PreferencesNotifier.create<bool, bool>("started_by_user", false);
 
