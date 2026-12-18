@@ -145,6 +145,9 @@ interface PlatformInterfaceWrapper : PlatformInterface {
         return InterfaceArray(interfaces.iterator())
     }
 
+    // This build is distributed directly as an APK, not through an app store.
+    override fun underAppStore(): Boolean = false
+
     override fun underNetworkExtension(): Boolean = false
 
     override fun includeAllNetworks(): Boolean = false
